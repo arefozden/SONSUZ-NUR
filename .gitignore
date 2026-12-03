@@ -1,0 +1,14 @@
+*.pdf
+database/
+reports/
+public/covers/
+__pycache__/
+node_modules/
+dist/
+
+node_modules/
+dist/
+*.pdf
+database/
+reports/
+public/covers/
